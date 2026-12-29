@@ -42,7 +42,7 @@
 
 ```text
 .
-├── work3.py          # メインスクリプト
+├── work6.py          # メインスクリプト
 ├── requirements.txt  # 依存ライブラリ一覧（任意で追加）
 ├── README.md         # 本ドキュメント
 ├── book.xlsx         # 実行後に生成されるExcelファイル
@@ -55,8 +55,8 @@
 
 ### 1. リポジトリのクローン
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/yuto1229/books-scraper-excel.git
+cd books-scraper-excel
 ```
 
 ### 2. 依存ライブラリのインストール
@@ -68,7 +68,7 @@ pip install requests beautifulsoup4 pandas openpyxl
 
 ### 3. スクリプトの実行
 ```bash
-python work3.py
+python3 work6.py
 ```
 
 実行が完了すると、同じディレクトリに以下のファイルが生成されます。
@@ -89,10 +89,10 @@ python work3.py
 
 ## 設定のカスタマイズ
 
-`work3.py` 上部の定数を変更することで、取得範囲や出力先を調整できます。
+`work6.py` 上部の定数を変更することで、取得範囲や出力先を調整できます。
 
 ```python
-BASE_URL = '[https://books.toscrape.com/](https://books.toscrape.com/)'
+BASE_URL = 'https://books.toscrape.com/'
 MAX_PAGES = 3          # 取得する最大ページ数
 REQUEST_TIMEOUT = 10   # タイムアウト秒数
 SLEEP_SECONDS = 1      # ページ遷移間の待機秒数
